@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portal | Morgan Wallen</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+  <!-- POPUP NOTIFICATION -->
+  <div class="fan-toast" id="fanToast">
+    <div class="fan-toast-icon">🎸</div>
+    <div class="fan-toast-text">
+      <strong>Welcome, Dear Fan!</strong>
+      <span>Scroll down to see exclusive packages & tickets.</span>
+    </div>
+    <button class="fan-toast-close" onclick="closeToast()">✕</button>
+  </div>
+
+  <!-- NAVBAR -->
+  <nav class="navbar">
+    <a href="index.html" class="nav-brand">MW</a>
+    
+    <div class="nav-menu" id="navMenu">
+      <a href="#cards" onclick="toggleMenu()">Fan Cards</a>
+      <a href="#experience" onclick="toggleMenu()">Meet Morgan</a>
+      <a href="#tickets" onclick="toggleMenu()">Get Tickets</a>
+      <a href="#gallery" onclick="toggleMenu()">Gallery</a>
+    </div>
+
+    <div class="nav-actions">
+      <button class="theme-toggle" onclick="toggleTheme()" id="themeBtn">🌙</button>
+      <button class="hamburger" onclick="toggleMenu()">☰</button>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <section class="portal-hero">
+    <div class="portal-hero-bg"></div>
+    <div class="portal-hero-overlay"></div>
+    <div class="portal-hero-content">
+      <div class="portal-badge">Official Fan Hub</div>
+      <h1 class="portal-title">Morgan Wallen</h1>
+      <p class="portal-tagline">American Country Singer • Songwriter • Global Icon</p>
+      <div class="hero-scroll-hint">Scroll to explore ↓</div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section class="section" id="about">
+    <div class="section-inner">
+      <h2 class="section-title">About Morgan</h2>
+      <div class="about-grid">
+        <div class="about-image">
+          <img src="https://i.postimg.cc/9FCGNQDy/b21c9b751b4bd4f2ddae75135474cd28.jpg" alt="Morgan Wallen">
+        </div>
+        <div class="about-text">
+          <p>Morgan Wallen is an American country singer and songwriter from Sneedville, Tennessee. Born May 13, 1993, he rose to fame on <em>The Voice</em> in 2014 and has since become one of the most commercially successful artists in country music.</p>
+          <p>His albums <strong>Dangerous: The Double Album</strong> and <strong>One Thing at a Time</strong> both topped the Billboard charts. His single <strong>"Last Night"</strong> spent 16 weeks at No. 1 on the Billboard Hot 100 — the first solo male country singer to achieve that since 1981.</p>
+          <div class="about-stats">
+            <div class="stat"><span class="stat-number">11</span><span class="stat-label">Billboard Awards</span></div>
+            <div class="stat"><span class="stat-number">16</span><span class="stat-label">Weeks at No. 1</span></div>
+            <div class="stat"><span class="stat-number">$85M+</span><span class="stat-label">Net Worth</span></div>
+          </div>
+          <p class="about-network"><strong>Label:</strong> Big Loud Records | <strong>Management:</strong> Big Loud Management | <strong>Booking:</strong> The Neal Agency</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- GALLERY -->
+  <section class="section section-alt" id="gallery">
+    <div class="section-inner">
+      <h2 class="section-title">Gallery</h2>
+      <p class="section-subtitle">Moments from the world of Morgan Wallen</p>
+
+      <!-- VIDEOS -->
+      <div class="video-grid">
+        <video controls muted playsinline preload="metadata">
+          <source src="https://files.catbox.moe/c8uss4.mp4" type="video/mp4">
+        </video>
+        <video controls muted playsinline preload="metadata">
+          <source src="https://files.catbox.moe/7qr6az.mp4" type="video/mp4">
+        </video>
+        <video controls muted playsinline preload="metadata">
+          <source src="https://files.catbox.moe/zydt51.mp4" type="video/mp4">
+        </video>
+      </div>
+
+      <!-- PICTURES -->
+      <div class="gallery-grid">
+        <img src="https://i.postimg.cc/kG9tZTgG/33879ca27c507cf281dadd9527b02482.jpg" alt="Morgan 1">
+        <img src="https://i.postimg.cc/j2KJ9MSq/86b8d586e91c6960217039238ad83def.jpg" alt="Morgan 2">
+        <img src="https://i.postimg.cc/fLY9BGDJ/d14caa46b4aab28056ab05bd0176e6ba.jpg" alt="Morgan 3">
+        <img src="https://i.postimg.cc/yxBS5L8W/d5731c1898184a539c49c452f11a2b21.jpg" alt="Morgan 4">
+        <img src="https://i.postimg.cc/KjFgV08z/d77f7f90ec17433e856da7e5e953c11a.jpg" alt="Morgan 5">
+        <img src="https://i.postimg.cc/v8Ln9w0X/08de610ac6f2b65aad58e81397862332.jpg" alt="Morgan 6">
+        <img src="https://i.postimg.cc/G3JDYnXM/0d984aab18f9e3db32436ca3669e7a6b.jpg" alt="Morgan 7">
+        <img src="https://i.postimg.cc/bYHnbfmW/329b1c747d4c21462f83f911cbfc9561.jpg" alt="Morgan 8">
+        <img src="https://i.postimg.cc/nVYm7f3S/69771d0313b5ba4ac2dd840ac519bd42.jpg" alt="Morgan 9">
+        <img src="https://i.postimg.cc/Y2fFgBdy/977903c6375ed7601c6e4e4ee27a9ecf.jpg" alt="Morgan 10">
+        <img src="https://i.postimg.cc/wxhXVmjf/3c43930749fc2d3a1e29abb382f04b58.jpg" alt="Morgan 11">
+        <img src="https://i.postimg.cc/kMxQcbgj/b7bddd32bb416eec3675dd45b3977545.jpg" alt="Morgan 12">
+      </div>
+    </div>
+  </section>
+
+  <!-- TRUST / MOTIVATION MESSAGE BEFORE CARDS -->
+  <section class="section trust-section">
+    <div class="section-inner">
+      <h2 class="section-title">Trusted by Fans Worldwide</h2>
+      <p class="section-subtitle">Real fans. Real experiences. Real memories.</p>
+      <div class="trust-box">
+        <p class="trust-text">
+          <strong>Join thousands of Morgan Wallen fans who have already unlocked exclusive access.</strong><br><br>
+          Every fan card and ticket package is designed to bring you closer to the music, the moments, and the magic. 
+          Whether you're a longtime fan or discovering Morgan for the first time — this is your chance to be part of something special.
+        </p>
+        <div class="trust-stats">
+          <div class="trust-stat">
+            <span class="trust-number">10K+</span>
+            <span class="trust-label">Happy Fans</span>
+          </div>
+          <div class="trust-stat">
+            <span class="trust-number">100%</span>
+            <span class="trust-label">Secure Booking</span>
+          </div>
+          <div class="trust-stat">
+            <span class="trust-number">24/7</span>
+            <span class="trust-label">Fan Support</span>
+          </div>
+        </div>
+        <p class="trust-quote">"The best fan experience I've ever had. Worth every penny." — Sarah M.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- CARDS -->
+  <section class="section" id="cards">
+    <div class="section-inner">
+      <h2 class="section-title">Fan Cards</h2>
+      <p class="section-subtitle">Choose your tier and unlock exclusive benefits</p>
+      <div class="cards-grid">
+        <div class="fan-card">
+          <div class="fan-card-header"><h3>Regular</h3><div class="fan-card-price">$500</div></div>
+          <ul class="fan-card-benefits">
+            <li>✓ 5-min video call with Morgan</li>
+            <li>✓ 1-day free ticket</li>
+            <li>✓ Official fan badge</li>
+            <li>✓ Monthly newsletter</li>
+          </ul>
+          <button class="book-btn" onclick="book('Regular', 500)">Book Now</button>
+        </div>
+
+        <div class="fan-card fan-card-popular">
+          <div class="popular-tag">Most Popular</div>
+          <div class="fan-card-header"><h3>Normal</h3><div class="fan-card-price">$1000</div></div>
+          <ul class="fan-card-benefits">
+            <li>✓ 15-min video call with Morgan</li>
+            <li>✓ 3-day free ticket</li>
+            <li>✓ Signed poster</li>
+            <li>✓ Priority booking</li>
+            <li>✓ Official fan badge + newsletter</li>
+          </ul>
+          <button class="book-btn" onclick="book('Normal', 1000)">Book Now</button>
+        </div>
+
+        <div class="fan-card fan-card-vip">
+          <div class="vip-tag">VIP</div>
+          <div class="fan-card-header"><h3>VIP</h3><div class="fan-card-price">$1500</div></div>
+          <ul class="fan-card-benefits">
+            <li>✓ 30-min video call with Morgan</li>
+            <li>✓ VIP front-row ticket</li>
+            <li>✓ Backstage pass</li>
+            <li>✓ Exclusive merch bundle</li>
+            <li>✓ Priority booking + signed poster</li>
+            <li>✓ Discount on Exclusive Fan Experience</li>
+          </ul>
+          <button class="book-btn" onclick="book('VIP', 1500)">Book Now</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- EXCLUSIVE FAN EXPERIENCE -->
+  <section class="section section-alt" id="experience">
+    <div class="section-inner">
+      <h2 class="section-title">Exclusive Fan Experience</h2>
+      <p class="section-subtitle">An unforgettable premium experience</p>
+      <div class="experience-box">
+        <div class="experience-price">$2000</div>
+        <ul class="experience-benefits">
+          <li>✓ Premium front-row seat</li>
+          <li>✓ Private backstage tour</li>
+          <li>✓ Exclusive merchandise package</li>
+          <li>✓ Personal photo session</li>
+          <li>✓ Dedicated concierge service</li>
+        </ul>
+        <button class="book-btn book-btn-large" onclick="book('Exclusive Fan Experience', 2000)">Book Now</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- TICKETS (2027 UPCOMING TOUR) -->
+  <section class="section" id="tickets">
+    <div class="section-inner">
+      <h2 class="section-title">Tickets</h2>
+      <p class="section-subtitle">Upcoming 2027 tour dates, locations & pricing</p>
+      <div class="tickets-grid">
+
+        <!-- TICKET 1 -->
+        <div class="ticket-card">
+          <h3>General Admission</h3>
+          <div class="ticket-price">$350</div>
+          <div class="ticket-meta">
+            <p><strong>📍 Location:</strong> Bridgestone Arena, Nashville, TN</p>
+            <p><strong>📅 Date:</strong> March 14, 2027</p>
+            <p><strong>🕗 Time:</strong> 8:00 PM</p>
+            <p>Standard seating • Entry to show</p>
+          </div>
+          <button class="book-btn" onclick="book('General Ticket', 350)">Book Now</button>
+        </div>
+
+        <!-- TICKET 2 -->
+        <div class="ticket-card">
+          <h3>Premium Seating</h3>
+          <div class="ticket-price">$650</div>
+          <div class="ticket-meta">
+            <p><strong>📍 Location:</strong> SoFi Stadium, Los Angeles, CA</p>
+            <p><strong>📅 Date:</strong> June 9, 2027</p>
+            <p><strong>🕗 Time:</strong> 7:30 PM</p>
+            <p>Close to stage • Priority entry</p>
+          </div>
+          <button class="book-btn" onclick="book('Premium Ticket', 650)">Book Now</button>
+        </div>
+
+        <!-- TICKET 3 -->
+        <div class="ticket-card">
+          <h3>VIP Front Row</h3>
+          <div class="ticket-price">$1200</div>
+          <div class="ticket-meta">
+            <p><strong>📍 Location:</strong> Madison Square Garden, New York, NY</p>
+            <p><strong>📅 Date:</strong> September 18, 2027</p>
+            <p><strong>🕗 Time:</strong> 8:00 PM</p>
+            <p>Front row • Backstage access</p>
+          </div>
+          <button class="book-btn" onclick="book('VIP Ticket', 1200)">Book Now</button>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <p>© 2027 Morgan Wallen Fan Portal. All rights reserved.</p>
+    <p>Contact: <a href="https://wa.me/15393593770" id="whatsappLink" target="_blank">WhatsApp</a></p>
+  </footer>
+
+  <script src="js/portal.js"></script>
+</body>
+</html>
